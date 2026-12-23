@@ -51,7 +51,7 @@ Return ONLY a valid JSON object matching this exact structure:
 `;
 
     const response = await ai.models.generateContent({
-      model: 'gemini-2.0-flash',
+      model: 'gemini-3.8-flash',
       contents: prompt,
       config: {
         responseMimeType: 'application/json',
@@ -109,7 +109,7 @@ Return a JSON object with this exact structure:
 `;
 
     const response = await ai.models.generateContent({
-      model: 'gemini-2.0-flash',
+      model: 'gemini-3.8-flash',
       contents: [
         {
           inlineData: {
